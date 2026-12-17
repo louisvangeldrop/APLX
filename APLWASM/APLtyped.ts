@@ -79,7 +79,7 @@ function deal(l: number, r: number): number[] {
     return results.slice(0, r);
 };
 
-function from(alpha: number[], omega: number[]) {
+function from(alpha: number[], omega: number[]):number {
     const rho = alpha.length;
     const ol = omega.length;
     let z: number[] = new Array(rho);
@@ -91,7 +91,7 @@ function from(alpha: number[], omega: number[]) {
 
 // { indexGenerator, deal, from, gradeUp, ravel }
 
-function main(n: number, length: number) {
+function main(n: number, length: number):number[] {
     const dd: number[] = deal(length, length)
     const indexes: number[] = indexGenerator(length) //deal(length, length)
     // const ai = performance.now()

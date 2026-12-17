@@ -87,9 +87,9 @@ function main(n, length) {
     let gg = index.map((a, x, arr) => test = test && dd[a] === x);
     // return index[length - 1];
     const sorted = from(index, dd)
-    // print(sorted[length - 1])
+    print(sorted[length - 1])
     print(performance.now() - ai);
-    // print(test);
+    print(test);
 
 }
 var length = 7281

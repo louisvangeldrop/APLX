@@ -50,9 +50,9 @@ let FLAG = 0
 		];
 
 		const getName = person => person.lastname;
-		// console.time('engine');
+		console.time('engine');
 		for (let i = 0; i < 1000 * 1000 * 1000; i++) {
 			getName(people[i & 7]);
 		}
-		// console.timeEnd('engine');
+		console.timeEnd('engine');
 	})()
